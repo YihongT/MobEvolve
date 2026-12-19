@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "Please cite the MobEvolve paper when using this software."
+title: "MobEvolve: An Agentic Self-Evolving Heuristic System for Interpretable Human Mobility Generation"
+type: software
+license: MIT
+repository-code: "https://github.com/YihongT/MobEvolve"
+url: "https://arxiv.org/abs/2606.01640"
+authors:
+  - family-names: He
+    given-names: Junlin
+  - family-names: Tang
+    given-names: Yihong
+  - family-names: Nie
+    given-names: Tong
+  - family-names: Qu
+    given-names: Ao
+  - family-names: Liang
+    given-names: Yuebing
+  - family-names: Alizadeh
+    given-names: Hamzeh
+  - family-names: Liu
+    given-names: Bang
+  - family-names: Ma
+    given-names: Wei
+  - family-names: Sun
+    given-names: Lijun
+preferred-citation:
+  type: article
+  title: "MobEvolve: An Agentic Self-Evolving Heuristic System for Interpretable Human Mobility Generation"
+  journal: "arXiv preprint arXiv:2606.01640"
+  year: 2026
+  url: "https://arxiv.org/abs/2606.01640"
+  authors:
+    - family-names: He
+      given-names: Junlin
+    - family-names: Tang
+      given-names: Yihong
+    - family-names: Nie
+      given-names: Tong
+    - family-names: Qu
+      given-names: Ao
+    - family-names: Liang
+      given-names: Yuebing
+    - family-names: Alizadeh
+      given-names: Hamzeh
+    - family-names: Liu
+      given-names: Bang
+    - family-names: Ma
+      given-names: Wei
+    - family-names: Sun
+      given-names: Lijun
